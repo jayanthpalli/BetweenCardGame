@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Between Card Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎴 Between Card Game 🎴</h1>
+
+<div class="settings">
+  Players (1–5):
+  <input type="number" id="playerCount" min="1" max="5" value="3">
+  <button onclick="startGame()">Start Game</button>
+</div>
+
+<div class="board">
+
+  <div class="system-card">
+    <h2>System Card</h2>
+    <div class="card system" id="sysNum">?</div>
+  </div>
+
+  <div class="players-container" id="gameTable"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+body {
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle, #0b5138, #013220);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  margin: 20px 0;
+}
+
+.settings {
+  margin: 10px 0;
+  font-size: 20px;
+}
+
+.board {
+  width: 95%;
+  margin: 0 auto;
+  padding: 15px;
+  background: #004d40;
+  border-radius: 20px;
+}
+
+.system-card {
+  margin-bottom: 20px;
+}
+
+.system-card h2 {
+  margin-bottom: 10px;
+}
+
+.players-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.player-card {
+  background: #00695c;
+  border-radius: 15px;
+  width: 200px;
+  margin: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 3px 3px 8px black;
+  font-size: 18px;
+  position: relative;
+}
+
+.player-card.active {
+  border: 3px solid orange;
+  animation: blink 1s infinite;
+}
+
+.player-card.win { border: 3px solid green; }
+.player-card.loss { border: 3px solid red; }
+.player-card.drop { border: 3px solid gray; }
+
+.player-name input {
+  width: 80%;
+  text-align: center;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  padding: 3px;
+}
+
+.card-circle {
+  width: 60px;
+  height: 60px;
+  background: white;
+  color: black;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: bold;
+  margin: 5px;
+  font-size: 20px;
+  box-shadow: 2px 2px 5px black;
+  transition: transform 0.3s;
+}
+
+.card-circle:hover {
+  transform: scale(1.2);
+}
+
+.system {
+  width: 90px;
+  height: 90px;
+  font-size: 28px;
+  margin: 0 auto;
+}
+
+@keyframes blink {
+  50% { opacity: 0.3; }
+}
